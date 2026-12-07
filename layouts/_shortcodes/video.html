@@ -1,0 +1,9 @@
+{{- /* Privacy-enhanced YouTube embed: {{< video id="…" title="…" caption="…" >}}.
+       Uses youtube-nocookie.com, so YouTube sets no cookies until the visitor presses play. */ -}}
+<figure class="video">
+  <div class="video-frame">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ .Get "id" }}" title="{{ .Get "title" }}" loading="lazy"
+      allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  {{- with .Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>

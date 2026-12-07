@@ -1,0 +1,14 @@
+{{- /* A full-width photo in a page: {{< photo src="images/…" alt="…" caption="…" >}}. Caption is optional. */ -}}
+{{- with resources.Get (.Get "src") }}
+{{- $webp := .Resize "1200x webp q82" }}
+{{- $jpg := .Resize "1200x jpg q82" }}
+<figure class="photo">
+  <picture>
+    <source srcset="{{ $webp.RelPermalink }}" type="image/webp">
+    <img src="{{ $jpg.RelPermalink }}" width="{{ $jpg.Width }}" height="{{ $jpg.Height }}" alt="{{ $.Get "alt" }}" loading="lazy">
+  </picture>
+  {{- with $.Get "caption" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
+{{- else }}
+{{- errorf "photo shortcode: image %q not found in assets" (.Get "src") }}
+{{- end }}

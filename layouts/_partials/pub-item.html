@@ -1,0 +1,13 @@
+{{- /* One publication, with the year hanging in a left column.
+       Used on the Publications page and the homepage. Set `oa: true` in the data for an Open access tag. */ -}}
+{{- $href := "" }}
+{{- with .url }}{{ $href = . }}{{ end }}
+{{- with .doi }}{{ $href = printf "https://doi.org/%s" . }}{{ end }}
+<li{{ if .oa }} data-oa="true"{{ end }}>
+  <p class="dated-date">{{ .year }}</p>
+  <div>
+    <p class="pub-authors">{{ .authors | markdownify }}</p>
+    <p class="pub-title">{{ if $href }}<a href="{{ $href }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</p>
+    <p class="pub-venue">{{ .venue | markdownify }}{{ with .doi }} · DOI <a href="https://doi.org/{{ . }}">{{ . }}</a>{{ end }}{{ if .oa }}<span class="tag-oa">Open access</span>{{ end }}</p>
+  </div>
+</li>

@@ -1,0 +1,47 @@
+baseURL = "https://cinammonbuncandle26.github.io/oliviataylor/"
+locale = "en-GB"
+title = "Olivia Taylor"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss"]
+
+[params]
+  name = "Olivia Taylor"
+  jobTitle = "Assistant Professor in Geography"
+  institution = "University of Sussex"
+  email = "o.g.taylor@sussex.ac.uk"
+  sussexProfile = "https://profiles.sussex.ac.uk/p369661-olivia-taylor/about"
+  orcid = "https://orcid.org/0000-0002-2862-7935"
+  linkedin = "https://www.linkedin.com/in/oliviataylor2022/"
+  # Add your Google Scholar profile address here and it appears in the footer.
+  googleScholar = "https://scholar.google.com/citations?user=R0BCw0IAAAAJ&hl=en"
+  description ="Olivia Taylor is an Assistant Professor in Geography at the University of Sussex, researching climate and disaster finance, debt and climate justice."
+
+[markup.goldmark.renderer]
+  unsafe = false
+[markup.goldmark.parser.attribute]
+  block = true
+
+[[menus.main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 1
+[[menus.main]]
+  name = "About"
+  pageRef = "/about"
+  weight = 5
+[[menus.main]]
+  name = "Research"
+  pageRef = "/research"
+  weight = 10
+[[menus.main]]
+  name = "Publications"
+  pageRef = "/publications"
+  weight = 20
+[[menus.main]]
+  name = "Teaching"
+  pageRef = "/teaching"
+  weight = 30
+[[menus.main]]
+  name = "Outreach / Media"
+  pageRef = "/outreach"
+  weight = 40

@@ -1,0 +1,124 @@
+# Publications list. Olivia's name is wrapped in ** ** so it shows in bold.
+# Give a DOI as `doi` (without https://doi.org/) or another web address as `url`.
+# Each group is listed in the order written here, newest first.
+# Add `oa: true` to an item to show an "Open access" tag.
+groups:
+  - heading: "Journal articles"
+    items:
+      - year: 2026
+        authors: "**Taylor, O.**"
+        title: "Climate and disaster risk financing: towards climate justice?"
+        venue: "*Dialogues on Climate Change*"
+        doi: "10.1177/29768659261485379"
+      - year: 2026
+        authors: "Parsons, L., Howarth, C., Gagnon, A. S., Kythreotis, A. P., Machen, R., de Campos, R. S., **Taylor, O.**, et al."
+        title: "Critical climate geographies"
+        venue: "*Progress in Human Geography*, 50(1), 98–115"
+        doi: "10.1177/03091325251365280"
+      - year: 2025
+        authors: "Gilbert, P. R. and **Taylor, O.**"
+        title: "Following money, mapping ‘development’: the opaque geographies of UK aid flows across the outsourcing assemblage"
+        venue: "*Geoforum*, 166, 104415"
+        doi: "10.1016/j.geoforum.2025.104415"
+      - year: 2025
+        authors: "**Taylor, O.**"
+        title: "Financing climate and disaster risk through contingency: the case of humanitarian risk pools"
+        venue: "*Geoforum*, 159, 104177"
+        doi: "10.1016/j.geoforum.2024.104177"
+      - year: 2024
+        authors: "**Taylor, O.** and Gilbert, P."
+        title: "Mapping the ‘business of development’: the geography of UK for-profit development contractors"
+        venue: "*Finance and Space*, 1(1), 489–493"
+        doi: "10.1080/2833115X.2024.2430180"
+      - year: 2023
+        authors: "Whitty, B., Sklair, J., Gilbert, P. R., Mawdsley, E., Russon, J.-A. and **Taylor, O.**"
+        title: "Outsourcing the business of development: the rise of for-profit consultancies in the UK aid sector"
+        venue: "*Development and Change*, 54(4), 892–917"
+        doi: "10.1111/dech.12782"
+      - year: 2023
+        authors: "**Taylor, O.**"
+        title: "The policy landscape and challenges of disaster risk financing: navigating risk and uncertainty"
+        venue: "*Disasters*, 47(3), 745–765"
+        doi: "10.1111/disa.12560"
+      - year: 2022
+        authors: "Mwangi, E., **Taylor, O.**, Todd, M. C., Visman, E., Kniveton, D., Kilavi, M., et al."
+        title: "Mainstreaming forecast based action into national disaster risk management systems: experience from drought risk management in Kenya"
+        venue: "*Climate and Development*, 14(8), 741–756"
+        doi: "10.1080/17565529.2021.1984194"
+      - year: 2022
+        authors: "Boult, V. L., Black, E., Abdillahi, H. S., Bailey, M., Harris, C., Kilavi, M., … **Taylor, O.** and Todd, M. C."
+        title: "Towards drought impact-based forecasting in a multi-hazard context"
+        venue: "*Climate Risk Management*, 35, 100402"
+        doi: "10.1016/j.crm.2022.100402"
+      - year: 2020
+        authors: "Newell, P. and **Taylor, O.**"
+        title: "Fiddling while the planet burns? COP25 in perspective"
+        venue: "*Globalizations*, 17(4), 580–592"
+        doi: "10.1080/14747731.2020.1726127"
+      - year: 2019
+        authors: "Newell, P., **Taylor, O.**, Naess, L. O., Thompson, J., Mahmoud, H., Ndaki, P., Rurangwa, R. and Teshome, A."
+        title: "Climate smart agriculture? Governing the sustainable development goals in Sub-Saharan Africa"
+        venue: "*Frontiers in Sustainable Food Systems*, 3, 55"
+        doi: "10.3389/fsufs.2019.00055"
+        oa: true
+      - year: 2018
+        authors: "Newell, P., **Taylor, O.** and Tonui, C."
+        title: "Governing food and agriculture in a warming world"
+        venue: "*Global Environmental Politics*, 18(2), 53–71"
+        doi: "10.1162/glep_a_00456"
+      - year: 2018
+        authors: "Newell, P. and **Taylor, O.**"
+        title: "Contested landscapes: the global political economy of climate-smart agriculture"
+        venue: "*The Journal of Peasant Studies*, 45(1), 108–129"
+        doi: "10.1080/03066150.2017.1324426"
+
+  - heading: "Book chapters"
+    items:
+      - year: 2025
+        authors: "**Taylor, O.** and Lazenby, M."
+        title: "The challenge of being ‘trusted messengers’ on climate change: practical strategies for more effective climate change teaching in higher education"
+        venue: "In Anderson, A. and Howarth, C. (eds) *Routledge Handbook on Climate Crisis Communication*, 297–309. Routledge"
+        doi: "10.4324/9781003044253-31"
+
+  - heading: "PhD thesis"
+    items:
+      - year: 2022
+        authors: "**Taylor, O.**"
+        title: "Shifting liabilities and logics of decision-making: the political economy of disaster risk financing"
+        venue: "PhD thesis, University of Sussex"
+        url: "https://hdl.handle.net/10779/uos.23490398"
+        oa: true
+
+  - heading: "Policy and knowledge exchange"
+    short: "Policy & KE outputs"
+    items:
+      - year: 2025
+        authors: "**Taylor, O.**"
+        title: "The political economy of UK private sector development contractors 2012–2022"
+        venue: "Flourish data story"
+        url: "https://public.flourish.studio/story/3215295/"
+      - year: 2025
+        authors: "Gilbert, P., **Taylor, O.**, Mawdsley, E., Sklair, J., Russon, J. and Whitty, B."
+        title: "Written evidence on in-donor refugee costs as a proportion of Official Development Assistance"
+        venue: "Home Affairs Committee, Asylum Accommodation Inquiry, UK Parliament"
+        url: "https://committees.parliament.uk/writtenevidence/136459/pdf/"
+      - year: 2025
+        authors: "Mawdsley, E., Gilbert, P., Phelan, S. J., Russon, J., Sklair, J., **Taylor, O.** and Whitty, B."
+        title: "Written evidence on development contractors and consultants research"
+        venue: "International Development Committee, Value for Money Inquiry, UK Parliament"
+        url: "https://committees.parliament.uk/writtenevidence/133565/pdf/"
+      - year: 2023
+        authors: "**Taylor, O.** and Mwangi, E."
+        title: "Uncovering the gaps: analysis of disaster-risk financial flows in Kenya from 2015 to 2022"
+        venue: "START Network report"
+        url: "https://www.anticipation-hub.org/news/uncovering-the-gaps-analysis-of-disaster-risk-financial-flows-in-kenya-from-2016-to-2022"
+      - year: 2022
+        authors: "**Taylor, O.**"
+        title: "Policy implications and lessons learned: the political economy of disaster risk financing"
+        venue: "Project report, Science for Humanitarian Emergencies and Resilience. PreventionWeb"
+        url: "https://www.preventionweb.net/publication/policy-implications-and-lessons-learned-political-economy-disaster-risk-financing"
+      - year: 2020
+        authors: "**Taylor, O.**, Mwangi, E., Visman, E., et al."
+        title: "Co-producing approaches to forecast-based early action for drought and floods in Kenya: ForPAc case study"
+        venue: "In *A manual for co-production in African weather and climate services*. WISER and FCFA, Cape Town"
+        url: "https://sro.sussex.ac.uk/id/eprint/94330/"

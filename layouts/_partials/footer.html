@@ -1,0 +1,29 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-name">{{ site.Params.name }}</p>
+      <p class="footer-role">{{ site.Params.jobTitle }}<br>{{ site.Params.institution }}</p>
+    </div>
+    <nav aria-label="Contact and profiles">
+      <p class="footer-label">Contact</p>
+      <ul class="footer-links">
+        <li><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></li>
+        <li><a href="{{ site.Params.sussexProfile }}">University profile</a></li>
+        <li><a href="{{ site.Params.orcid }}">ORCID</a></li>
+        {{- with site.Params.googleScholar }}
+        <li><a href="{{ . }}">Google Scholar</a></li>
+        {{- end }}
+        <li><a href="{{ site.Params.linkedin }}">LinkedIn</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Site">
+      <p class="footer-label">Site</p>
+      <ul class="footer-links two-col">
+        {{- range site.Menus.main }}
+        <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+        {{- end }}
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-base"><p>© {{ now.Year }} {{ site.Params.name }}</p></div>
+</footer>

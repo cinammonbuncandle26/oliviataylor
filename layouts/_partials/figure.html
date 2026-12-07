@@ -1,0 +1,21 @@
+{{- /* A figure in a 4:3 frame with a caption. Takes one entry from the Research page's `figures` map.
+       `fit: contain` shows the whole image (for charts and drawings); otherwise it is cropped to fill. */ -}}
+{{- $fig := . }}
+{{- with resources.Get $fig.image }}
+{{- $webp := .Resize "760x webp q85" }}
+{{- $fallback := .Resize "760x jpg q85" }}
+<figure class="figure">
+  <div class="figure-frame{{ if eq $fig.fit "contain" }} is-contain{{ end }}{{ if eq $fig.ratio "natural" }} is-natural{{ end }}">
+    <picture>
+      <source srcset="{{ $webp.RelPermalink }}" type="image/webp">
+      <img src="{{ $fallback.RelPermalink }}" width="{{ $fallback.Width }}" height="{{ $fallback.Height }}" alt="{{ $fig.alt }}" loading="lazy">
+    </picture>
+  </div>
+  <figcaption>{{ $fig.caption | markdownify }} <a href="{{ .RelPermalink }}">View full size<span class="visually-hidden"> image for {{ index (split ($fig.caption | markdownify | plainify) ".") 0 }}</span></a></figcaption>
+  {{- with $fig.button }}
+  <p class="figure-action"><a class="btn" href="{{ .url }}">{{ .text }} <span aria-hidden="true">→</span></a></p>
+  {{- end }}
+</figure>
+{{- else }}
+{{- errorf "figure: image %q not found in assets" $fig.image }}
+{{- end }}

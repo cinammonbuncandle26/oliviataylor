@@ -1,0 +1,15 @@
+{{- /* Talks and media from data/talks.yaml, date in a left column. Pass a number to show only the latest few. */ -}}
+{{- $items := hugo.Data.talks.items }}
+{{- if . }}{{ $items = first . $items }}{{ end }}
+<ul class="dated">
+  {{- range $items }}
+  <li>
+    <p class="dated-date">{{ .date }}</p>
+    <div>
+      <p class="talk-kind">{{ .kind }}</p>
+      <p class="pub-title">{{ if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</p>
+      <p class="pub-venue">{{ .venue }}</p>
+    </div>
+  </li>
+  {{- end }}
+</ul>

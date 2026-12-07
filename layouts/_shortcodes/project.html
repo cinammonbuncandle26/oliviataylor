@@ -1,0 +1,8 @@
+{{- /* A project row: title, funder, summary on the left (7 columns); its 4:3 figure on the right (4 columns). */ -}}
+{{- $fig := index .Page.Params.figures (.Get "figure") }}
+<div class="project grid">
+  <div class="project-text">
+    {{ .Inner | .Page.RenderString (dict "display" "block") }}
+  </div>
+  {{- with $fig }}{{ partial "figure.html" . }}{{ end }}
+</div>

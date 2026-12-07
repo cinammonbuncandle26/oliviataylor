@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<div class="page-body">
+  <div class="container grid">
+    {{- if .Params.wide }}
+    {{- /* Wide pages (Research): text and figures share the full 12 columns. */}}
+    <div class="wide-col prose">
+      {{- with .Params.areas }}
+      <div class="grid"><div class="main-col">
+        <h2 class="aside-label" style="margin:0">Research areas</h2>
+        <ul class="chips">
+          {{- range . }}<li>{{ . }}</li>{{ end }}
+        </ul>
+      </div></div>
+      {{- end }}
+      {{ .Content }}
+    </div>
+    {{- else }}
+    <div class="main-col prose">{{ .Content }}</div>
+    {{ partial "aside.html" . }}
+    {{- end }}
+  </div>
+</div>
+{{ end }}

@@ -1,0 +1,37 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- $title := cond .IsHome site.Title (printf "%s · %s" .Title site.Title) }}
+<title>{{ $title }}</title>
+{{- /* Description: the page's own `description`, else its lead, else the site's. */}}
+{{- $desc := site.Params.description }}
+{{- with .Params.lead }}{{ $desc = . }}{{ end }}
+{{- with .Params.description }}{{ $desc = . }}{{ end }}
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<meta name="theme-color" content="#F6F1EA">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:type" content="{{ cond .IsHome "profile" "website" }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="en_GB">
+{{- /* Share image: the page's own `ogImage` (an image in assets), else the portrait. */}}
+{{- $ogSrc := .Params.ogImage | default "images/olivia-taylor.jpg" }}
+{{- with resources.Get $ogSrc }}
+{{- $og := .Fill "1200x630 Center jpg q80" }}
+{{- if eq $ogSrc "images/olivia-taylor.jpg" }}{{ $og = .Fill "1200x630 Top jpg q80" }}{{ end }}
+<meta property="og:image" content="{{ $og.Permalink }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+{{- end }}
+{{- $css := resources.Get "css/style.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- if .IsHome }}
+{{- $same := slice site.Params.sussexProfile site.Params.orcid site.Params.linkedin }}
+{{- with site.Params.googleScholar }}{{ $same = $same | append . }}{{ end }}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "Person" "name" site.Params.name "jobTitle" site.Params.jobTitle "email" site.Params.email "url" site.BaseURL "affiliation" (dict "@type" "CollegeOrUniversity" "name" site.Params.institution) "sameAs" $same | jsonify | safeJS }}
+</script>
+{{- end }}

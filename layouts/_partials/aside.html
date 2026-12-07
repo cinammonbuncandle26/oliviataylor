@@ -1,0 +1,48 @@
+{{- /* The right-hand column on inner pages, built from the page's `aside` front matter:
+       photo (portrait or an image in assets), email (shown as text),
+       facts (label + text), related (text + url). Each part is optional. */ -}}
+{{- with .Params.aside }}
+<aside class="aside" aria-label="{{ .label | default "About this page" }}">
+  {{- with .photo }}
+  {{- with resources.Get .src }}
+  {{- $webp := .Fill "640x640 Top webp q80" }}
+  {{- $jpg := .Fill "640x640 Top jpg q82" }}
+  <figure class="aside-photo" style="margin:0">
+    <picture>
+      <source srcset="{{ $webp.RelPermalink }}" type="image/webp">
+      <img src="{{ $jpg.RelPermalink }}" width="{{ $jpg.Width }}" height="{{ $jpg.Height }}" alt="{{ $.Params.aside.photo.alt }}" loading="lazy">
+    </picture>
+  </figure>
+  {{- end }}
+  {{- end }}
+
+  {{- with .email }}
+  <div class="aside-block">
+    <p class="aside-label">{{ . }}</p>
+    <p class="aside-email"><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+  </div>
+  {{- end }}
+
+  {{- with .facts }}
+  <div class="aside-block">
+    <p class="aside-label">{{ $.Params.aside.factsLabel | default "At a glance" }}</p>
+    <ul class="aside-list">
+      {{- range . }}
+      <li><span class="fact-label">{{ .label }}</span>{{ .text | markdownify }}</li>
+      {{- end }}
+    </ul>
+  </div>
+  {{- end }}
+
+  {{- with .related }}
+  <div class="aside-block">
+    <p class="aside-label">{{ $.Params.aside.relatedLabel | default "Related" }}</p>
+    <ul class="aside-list">
+      {{- range . }}
+      <li><a href="{{ .url }}">{{ .text }}</a></li>
+      {{- end }}
+    </ul>
+  </div>
+  {{- end }}
+</aside>
+{{- end }}

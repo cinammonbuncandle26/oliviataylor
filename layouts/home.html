@@ -1,0 +1,61 @@
+{{ define "main" }}
+{{- $research := site.GetPage "/research" }}
+{{- $pubs := site.GetPage "/publications" }}
+{{- $proj := .Params.project }}
+
+<section class="hero" aria-labelledby="name">
+  <div class="container grid">
+    <div class="hero-text">
+      <p class="eyebrow">{{ .Params.eyebrow }}</p>
+      <h1 id="name">{{ site.Params.name }}</h1>
+      <p class="tagline">{{ .Params.heading }}</p>
+      <div class="hero-bio">{{ .Content }}</div>
+      <p class="actions">
+        <a class="btn" href="{{ $research.RelPermalink }}">My research</a>
+        <a class="text-link" href="{{ (site.GetPage "/about").RelPermalink }}">Read my bio →</a>
+      </p>
+    </div>
+    {{- with resources.Get "images/olivia-taylor.jpg" }}
+    {{- $webp := .Fill "800x800 Top webp q80" }}
+    {{- $jpg := .Fill "800x800 Top jpg q82" }}
+    <figure class="hero-portrait">
+      <picture>
+        <source srcset="{{ $webp.RelPermalink }}" type="image/webp">
+        <img src="{{ $jpg.RelPermalink }}" width="{{ $jpg.Width }}" height="{{ $jpg.Height }}" alt="Portrait of Olivia Taylor, smiling, outdoors">
+      </picture>
+    </figure>
+    {{- end }}
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="project-h">
+  <div class="container">
+    <div class="home-section-inner grid">
+      <div class="section-head"><h2 class="eyebrow" id="project-h">Current project</h2></div>
+      <div class="section-body home-project">
+        <div>
+          <h3>{{ $proj.title }}</h3>
+          <p class="meta">Funder: {{ $proj.funder }}</p>
+          <p>{{ $proj.summary }}</p>
+          <p class="section-more"><a href="{{ $research.RelPermalink }}">Read about my research →</a></p>
+        </div>
+        {{- with index $research.Params.figures $proj.figure }}{{ partial "figure.html" . }}{{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="pubs-h">
+  <div class="container">
+    <div class="home-section-inner grid">
+      <div class="section-head"><h2 class="eyebrow" id="pubs-h">Latest publications</h2></div>
+      <div class="section-body">
+        <ul class="dated">
+          {{- range first 3 (index hugo.Data.publications.groups 0).items }}{{ partial "pub-item.html" . }}{{ end }}
+        </ul>
+        <p class="section-more"><a href="{{ $pubs.RelPermalink }}">All publications →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

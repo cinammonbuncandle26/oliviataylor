@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{ partial "page-head.html" . }}
+<div class="page-body">
+  <div class="container grid">
+    <div class="main-col">
+      {{ .Content }}
+      {{ partial "publications.html" . }}
+    </div>
+    {{ partial "aside.html" . }}
+  </div>
+</div>
+{{ end }}

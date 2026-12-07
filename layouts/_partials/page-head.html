@@ -1,0 +1,10 @@
+{{- /* Title block at the top of each inner page: numbered eyebrow, H1, optional lead, then a hairline. */ -}}
+<header class="page-head">
+  <div class="container">
+    <div class="page-head-inner">
+      {{- with .Params.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}
+      <h1>{{ .Title }}</h1>
+      {{- with .Params.lead }}<p class="page-lead">{{ . }}</p>{{ end }}
+    </div>
+  </div>
+</header>

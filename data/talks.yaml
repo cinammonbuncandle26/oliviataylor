@@ -1,0 +1,18 @@
+# Talks and media, newest first. Shown on the Outreach and Media page.
+# `date` is shown in the left column (keep it short, e.g. "Jul 2026").
+# Give a web address as `url` if there is one.
+items:
+  - date: "Jul 2026"
+    kind: "Talk"
+    title: "A geographer's field guide to climate change"
+    venue: "Royal Geographical Society, Geographical Association and PTI Geography Symposium"
+  - date: "Oct 2025"
+    kind: "Lecture"
+    title: "Roy Metcalfe Inaugural Lecture"
+    venue: "Brighton Geographical Association"
+  # TODO: add the date this video was published (YouTube didn't show it).
+  - date: "Video"
+    kind: "Video"
+    title: "How does climate change impact vulnerable communities?"
+    venue: "The Curious Geographer, YouTube"
+    url: "https://www.youtube.com/watch?v=ETx3ghRKG-w"
