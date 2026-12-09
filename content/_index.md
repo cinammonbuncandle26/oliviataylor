@@ -10,4 +10,4 @@ project:
   figure: "barbados"
 ---
 
-I'm an Assistant Professor in Geography at the University of Sussex. I work on the critical geographies of climate change and development, with a particular focus on climate and disaster finance. The core theme of my research is how the burdens of climate risk are distributed, who bears them, and what more equitable alternatives might look like.
+I'm an Assistant Professor in Geography at the University of Sussex. My research focusses on the critical geographies of climate change and development, with a particular focus on climate and disaster finance. At its core, my research explores the unequal distribution of climate risk and the possibilities for more equitable approaches.
