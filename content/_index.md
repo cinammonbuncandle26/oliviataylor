@@ -10,4 +10,4 @@ project:
   figure: "barbados"
 ---
 
-I'm an Assistant Professor in Geography at the University of Sussex. A human geographer, I work on the critical geographies of climate change and development, with a particular focus on climate and disaster finance: who bears the financial burdens of climate change. My current research examines the climate disaster–debt–development nexus, specifically focussing on debt-based financial instruments in small island developing states.
+I'm an Assistant Professor in Geography at the University of Sussex. I work on the critical geographies of climate change and development, with a particular focus on climate and disaster finance. The core theme of my research is how the burdens of climate risk are distributed, who bears them, and what more equitable alternatives might look like.

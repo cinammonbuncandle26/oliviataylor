@@ -57,7 +57,7 @@ Our findings showed an uneven and highly bifurcated market for development aid c
 {{< /project >}}
 
 {{< project figure="risk" >}}
-### Political economy of Forecast-Based Action in the context of the 'new humanitarianism' paradigm (PhD)
+### Political economy of Forecast-Based Action in the context of the ‘new humanitarianism’ paradigm (PhD)
 
 Funder: NERC / ESRC Studentship
 {.meta}
