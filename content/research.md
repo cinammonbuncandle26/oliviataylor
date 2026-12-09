@@ -2,7 +2,6 @@
 title: "Research"
 eyebrow: "02 — Research"
 wide: true
-lead: "The underlying theme of my research is how financial instruments and logics shape responses to development, climate risk, and humanitarian crisis, and what this means for power, justice, and governance."
 # Figures shown beside each project, in a 4:3 frame. fit: "contain" shows the whole image instead of cropping it;
 # ratio: "natural" keeps the image's own shape (for upright photos).
 # Add a `button` (text + url) to show a button under the figure.
